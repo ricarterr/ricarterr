@@ -8,7 +8,7 @@ Formado em **Gestão da Tecnologia da Informação (GTI)** e estudante de **Biom
 
 ## Projetos em destaque
 
-- **[monitoramento-quedas](https://github.com/ricarterr/monitoramento-quedas)** — detecção local de quedas com visão computacional (MediaPipe), câmeras RTSP/ONVIF e alertas, em Python.
+
 - **[Gabaritei](https://github.com/ricarterr/Gabaritei)** — PWA de estudos para concursos públicos, com React, Tailwind e Supabase.
 - **[MyMob](https://github.com/ricarterr/MyMob)** — controle de vencimentos e automação de cobranças via WhatsApp, em React.
 - **[Vaga-Match](https://github.com/ricarterr/Vaga-Match)** — analisador de currículos em PDF com fuzzy matching de palavras-chave, em Python.
